@@ -1,0 +1,14 @@
+.head {
+background-color: brown;
+color:aqua;
+text-align: center;
+max-height: 800px;
+margin: 0 auto;
+}
+main{
+ background-color: blueviolet;   
+color: azure;
+text-align: center;
+max-height: 800px;
+margin: 0 auto;
+}
